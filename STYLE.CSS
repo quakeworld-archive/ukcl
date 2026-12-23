@@ -1,0 +1,16 @@
+body	{background-color: #ffffff;
+	 font-family: arial; 
+	 font-size: 10 pt;
+	 text: #000033}
+
+A:active	{text-decoration: none;
+		 color: #ff0000} 
+
+A:link	{text-decoration: none;
+		 color: #990000}
+		 
+A:visited	{text-decoration: none;
+		 color: #666699}
+		 
+A:hover	{text-decoration: none;
+		 color: #ff0000}
